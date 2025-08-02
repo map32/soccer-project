@@ -1,0 +1,11 @@
+*.db
+*.db-info
+*.db-shm
+*db-wal
+Scripts/
+share/
+node_modules/
+Lib/
+Include/
+*.pyc
+pyvenv.cfg
